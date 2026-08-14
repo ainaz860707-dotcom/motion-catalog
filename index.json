@@ -1,0 +1,996 @@
+[
+  {
+    "id": "lumina-footer",
+    "title": "Lumina",
+    "category": "Footer Section",
+    "type": "footer",
+    "chars": 5113
+  },
+  {
+    "id": "neuralyn-hero",
+    "title": "Neuralyn",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 5257
+  },
+  {
+    "id": "no-code-waitlist",
+    "title": "No-Code Waitlist",
+    "category": "Waitlist",
+    "type": "hero",
+    "chars": 6532
+  },
+  {
+    "id": "neon-logic",
+    "title": "Neon Logic",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 13601
+  },
+  {
+    "id": "taskly-hero",
+    "title": "Taskly",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 2465
+  },
+  {
+    "id": "price-calculator",
+    "title": "Price Calculator",
+    "category": "SaaS",
+    "type": "pricing",
+    "chars": 3168
+  },
+  {
+    "id": "rocket-pricing",
+    "title": "Rocket Pricing",
+    "category": "Pricing",
+    "type": "pricing",
+    "chars": 8841
+  },
+  {
+    "id": "bloom-ai-hero",
+    "title": "Bloom AI",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3900
+  },
+  {
+    "id": "datacore-booking-hero",
+    "title": "Datacore Booking",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 2826
+  },
+  {
+    "id": "digitwist-hero",
+    "title": "Digitwist AI Builder",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 6001
+  },
+  {
+    "id": "velorah-hero",
+    "title": "Velorah",
+    "category": "Agency",
+    "type": "hero",
+    "chars": 3788
+  },
+  {
+    "id": "haul-footer",
+    "title": "HAUL!",
+    "category": "Footer Section",
+    "type": "footer",
+    "chars": 4329
+  },
+  {
+    "id": "halo-usd-landing",
+    "title": "USD Halo",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 8531
+  },
+  {
+    "id": "power-ai-hero",
+    "title": "Power AI",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3838
+  },
+  {
+    "id": "stellar-ai-hero",
+    "title": "Stellar AI",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3973
+  },
+  {
+    "id": "vex-ventures-hero",
+    "title": "VEX Ventures",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 5051
+  },
+  {
+    "id": "vize-footer",
+    "title": "Vize Footer",
+    "category": "Footer Section",
+    "type": "footer",
+    "chars": 7734
+  },
+  {
+    "id": "nexacore-control",
+    "title": "NexaCore Control",
+    "category": "Features",
+    "type": "features",
+    "chars": 8666
+  },
+  {
+    "id": "wellness-balance",
+    "title": "Wellness Balance",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 7840
+  },
+  {
+    "id": "404-planet",
+    "title": "404 Planet",
+    "category": "404",
+    "type": "404",
+    "chars": 7598
+  },
+  {
+    "id": "axion-about",
+    "title": "Axion About",
+    "category": "About",
+    "type": "about",
+    "chars": 4393
+  },
+  {
+    "id": "guardnet-benefits",
+    "title": "Guardnet Benefits",
+    "category": "Benefits",
+    "type": "features",
+    "chars": 4108
+  },
+  {
+    "id": "liquid-glass-cta",
+    "title": "Liquid Glass CTA",
+    "category": "CTA",
+    "type": "cta",
+    "chars": 10077
+  },
+  {
+    "id": "launchex-about",
+    "title": "LaunchEx About",
+    "category": "About",
+    "type": "about",
+    "chars": 6908
+  },
+  {
+    "id": "ai-image-generator-ui",
+    "title": "AI Image Generator UI",
+    "category": "AI",
+    "type": "hero",
+    "chars": 4480
+  },
+  {
+    "id": "kresna-footer",
+    "title": "Kresna Footer",
+    "category": "Footer Section",
+    "type": "footer",
+    "chars": 9163
+  },
+  {
+    "id": "intelligentx",
+    "title": "IntelligentX",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4182
+  },
+  {
+    "id": "fun-404-page",
+    "title": "Fun 404 Page",
+    "category": "Education Website",
+    "type": "hero",
+    "chars": 6085
+  },
+  {
+    "id": "stillmind",
+    "title": "Stillmind",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6025
+  },
+  {
+    "id": "saas-value",
+    "title": "SaaS Value",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 8755
+  },
+  {
+    "id": "sentinel-ai-hero",
+    "title": "Sentinel AI",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 5940
+  },
+  {
+    "id": "blog-showcase",
+    "title": "Blog Showcase",
+    "category": "Blog",
+    "type": "Blog",
+    "chars": 4151
+  },
+  {
+    "id": "equilibrium",
+    "title": "Equilibrium",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4787
+  },
+  {
+    "id": "glow-features",
+    "title": "Glow Features",
+    "category": "Features Section",
+    "type": "features",
+    "chars": 3072
+  },
+  {
+    "id": "vision-reveal",
+    "title": "Vision Reveal",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 16723
+  },
+  {
+    "id": "pixel-grid-hover",
+    "title": "Pixel Grid Hover",
+    "category": "Case Studies",
+    "type": "blog",
+    "chars": 8672
+  },
+  {
+    "id": "404",
+    "title": "Nexto 404",
+    "category": "404",
+    "type": "hero",
+    "chars": 5689
+  },
+  {
+    "id": "beauty-categories",
+    "title": "Beauty Categories",
+    "category": "Categories",
+    "type": "features",
+    "chars": 4038
+  },
+  {
+    "id": "immersive-ocean",
+    "title": "Immersive Ocean",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4030
+  },
+  {
+    "id": "max-reed-portfolio",
+    "title": "Max Reed Portfolio",
+    "category": "Features",
+    "type": "features",
+    "chars": 5397
+  },
+  {
+    "id": "innovation-landing",
+    "title": "Innovation",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 8996
+  },
+  {
+    "id": "tech-noir-about",
+    "title": "Tech-Noir About",
+    "category": "About",
+    "type": "about",
+    "chars": 3555
+  },
+  {
+    "id": "skyelite-hero",
+    "title": "SkyElite Private Jets",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 2285
+  },
+  {
+    "id": "audio-showcase",
+    "title": "Audio Showcase",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6927
+  },
+  {
+    "id": "digital-experiences",
+    "title": "Digital Experiences",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 8994
+  },
+  {
+    "id": "aurora-onboard",
+    "title": "Aurora Onboard",
+    "category": "Sign Up",
+    "type": "mobile",
+    "chars": 4770
+  },
+  {
+    "id": "luminex-hero",
+    "title": "Luminex",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 162
+  },
+  {
+    "id": "rivr-hero",
+    "title": "RIVR",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 8089
+  },
+  {
+    "id": "build-with-us",
+    "title": "Build With Us",
+    "category": "Contact us",
+    "type": "hero",
+    "chars": 6252
+  },
+  {
+    "id": "cybersecurity-hero",
+    "title": "Cybersecurity Hero",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 11920
+  },
+  {
+    "id": "wellness-device",
+    "title": "Wellness Devicex",
+    "category": "Health",
+    "type": "hero",
+    "chars": 6903
+  },
+  {
+    "id": "cross-border",
+    "title": "Cross-Border",
+    "category": "Transportation",
+    "type": "mobile",
+    "chars": 6698
+  },
+  {
+    "id": "nexora-hero",
+    "title": "Nexora Automation",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 5344
+  },
+  {
+    "id": "subscription-agency",
+    "title": "Subscription Agency",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6172
+  },
+  {
+    "id": "wellbeing-os",
+    "title": "Wellbeing OS",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 5051
+  },
+  {
+    "id": "portfolio-cosmic-hero",
+    "title": "Portfolio Cosmic",
+    "category": "Portfolio",
+    "type": "hero",
+    "chars": 8253
+  },
+  {
+    "id": "prosthetics-hero",
+    "title": "Prosthetics Hero",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 3421
+  },
+  {
+    "id": "vortex-studio-hero",
+    "title": "AI Designer Portfolio",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 11458
+  },
+  {
+    "id": "retro-futurist",
+    "title": "Retro-Futurist",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 5713
+  },
+  {
+    "id": "aetheris-voyage-hero",
+    "title": "Aetheris Voyage",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 10190
+  },
+  {
+    "id": "aethera-hero",
+    "title": "Aethera Studio",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3169
+  },
+  {
+    "id": "contact-cybernetic",
+    "title": "Contact Cybernetic",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6423
+  },
+  {
+    "id": "digital-epoch-hero",
+    "title": "Digital Epoch",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 4594
+  },
+  {
+    "id": "health-portal",
+    "title": "Health Portal",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 16908
+  },
+  {
+    "id": "impact-ventures",
+    "title": "Impact Ventures",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4400
+  },
+  {
+    "id": "halo-use-case",
+    "title": "Halo Use Case",
+    "category": "Use Case",
+    "type": "features",
+    "chars": 7044
+  },
+  {
+    "id": "mindloop-landing",
+    "title": "Mindloop Landing",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 7242
+  },
+  {
+    "id": "wanderful-hero",
+    "title": "Wanderful Hero",
+    "category": "Travel",
+    "type": "hero",
+    "chars": 4223
+  },
+  {
+    "id": "wellness-companion",
+    "title": "Wellness Companion",
+    "category": "Wellness",
+    "type": "mobile",
+    "chars": 4095
+  },
+  {
+    "id": "nike-hover",
+    "title": "Nike Hover",
+    "category": "Features",
+    "type": "features",
+    "chars": 13726
+  },
+  {
+    "id": "orbis-hello",
+    "title": "Orbis Hello",
+    "category": "About",
+    "type": "about",
+    "chars": 5232
+  },
+  {
+    "id": "organic-odyssey",
+    "title": "Organic Odyssey",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4802
+  },
+  {
+    "id": "nexacore-results",
+    "title": "NexaCore Results",
+    "category": "Features",
+    "type": "features",
+    "chars": 9261
+  },
+  {
+    "id": "orbis-nft-landing",
+    "title": "Orbis NFT",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 8276
+  },
+  {
+    "id": "network-hero",
+    "title": "Network Hero",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 7543
+  },
+  {
+    "id": "portal",
+    "title": "Portal",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 5718
+  },
+  {
+    "id": "modern-agency",
+    "title": "Modern Agency",
+    "category": "Agency",
+    "type": "hero",
+    "chars": 10347
+  },
+  {
+    "id": "place-saver",
+    "title": "Place Saver",
+    "category": "Travel",
+    "type": "mobile",
+    "chars": 8226
+  },
+  {
+    "id": "travel-journal",
+    "title": "Travel Journal",
+    "category": "Travel",
+    "type": "mobile",
+    "chars": 5151
+  },
+  {
+    "id": "celestial-renewal",
+    "title": "Celestial Renewal",
+    "category": "Wellness",
+    "type": "hero",
+    "chars": 7343
+  },
+  {
+    "id": "ai-workflow-agents",
+    "title": "AI Workflow Agents",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 3215
+  },
+  {
+    "id": "f1-racing-hub",
+    "title": "F1 Racing Hub",
+    "category": "Statistics App",
+    "type": "mobile",
+    "chars": 10448
+  },
+  {
+    "id": "ai-workflow",
+    "title": "AI Workflow Hero",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 16580
+  },
+  {
+    "id": "portfolio-about",
+    "title": "Portfolio About",
+    "category": "About",
+    "type": "about",
+    "chars": 5431
+  },
+  {
+    "id": "securify-hero",
+    "title": "Securify Data Security",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 3822
+  },
+  {
+    "id": "tech-forward",
+    "title": "Tech-Forward",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 3400
+  },
+  {
+    "id": "radial-diagram",
+    "title": "Radial Diagram",
+    "category": "Testimonials",
+    "type": "testimonials",
+    "chars": 5364
+  },
+  {
+    "id": "rocket-cta",
+    "title": "Rocket CTA",
+    "category": "CTA",
+    "type": "cta",
+    "chars": 11622
+  },
+  {
+    "id": "stark-minimal-footer",
+    "title": "Stark Minimal Footer",
+    "category": "Footer",
+    "type": "footer",
+    "chars": 5437
+  },
+  {
+    "id": "prompt-hero",
+    "title": "PROMPT",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 13186
+  },
+  {
+    "id": "prisma-landing",
+    "title": "Prisma Creative Studio",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 8432
+  },
+  {
+    "id": "mind-body-healing",
+    "title": "Mind-Body Healing",
+    "category": "Medicine",
+    "type": "hero",
+    "chars": 5232
+  },
+  {
+    "id": "innovation-lab",
+    "title": "Innovation Lab",
+    "category": "Technology",
+    "type": "hero",
+    "chars": 6911
+  },
+  {
+    "id": "vaultshield",
+    "title": "VaultShield",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4734
+  },
+  {
+    "id": "portal-hero",
+    "title": "Portal",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 6663
+  },
+  {
+    "id": "visual-hero",
+    "title": "Visual Hero",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 8275
+  },
+  {
+    "id": "transform-data-hero",
+    "title": "Transform Data",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3605
+  },
+  {
+    "id": "church-community",
+    "title": "Church Community",
+    "category": "Church",
+    "type": "mobile",
+    "chars": 5380
+  },
+  {
+    "id": "3d-collectible-hero",
+    "title": "3D Collectible Hero",
+    "category": "3D Website",
+    "type": "3D Website",
+    "chars": 5347
+  },
+  {
+    "id": "codenest-hero",
+    "title": "CodeNest Coding Platform",
+    "category": "Landing Page",
+    "type": "hero",
+    "chars": 2581
+  },
+  {
+    "id": "convix-software-hero",
+    "title": "SAAS Software",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 5587
+  },
+  {
+    "id": "wellness-hero",
+    "title": "Wellness Hero",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 4719
+  },
+  {
+    "id": "bold-studio",
+    "title": "Bold Studio",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6067
+  },
+  {
+    "id": "animated-cards",
+    "title": "Animated Cards",
+    "category": "Component",
+    "type": "carousel",
+    "chars": 36212
+  },
+  {
+    "id": "arceage-stats",
+    "title": "Arceage Stats",
+    "category": "Stats",
+    "type": "stats",
+    "chars": 7826
+  },
+  {
+    "id": "cognitra-feature",
+    "title": "Cognitra Feature",
+    "category": "Feature",
+    "type": "features",
+    "chars": 3241
+  },
+  {
+    "id": "coffee-rewards",
+    "title": "Coffee Rewards",
+    "category": "Loyalty App",
+    "type": "mobile",
+    "chars": 5054
+  },
+  {
+    "id": "duolingo-styleguide-hero",
+    "title": "Duolingo Styleguide",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 10777
+  },
+  {
+    "id": "faq-cta",
+    "title": "FAQ CTA",
+    "category": "CTA",
+    "type": "cta",
+    "chars": 9456
+  },
+  {
+    "id": "designpro-hero",
+    "title": "DesignPro Academy",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3038
+  },
+  {
+    "id": "asme-hero",
+    "title": "Asme",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 4360
+  },
+  {
+    "id": "design-rocket-email-hero",
+    "title": "Email Marketing",
+    "category": "Email Marketing",
+    "type": "hero",
+    "chars": 7972
+  },
+  {
+    "id": "dot-hero",
+    "title": "Dot",
+    "category": "Hero Section",
+    "type": "hero",
+    "chars": 3871
+  },
+  {
+    "id": "email-landing-page",
+    "title": "Email Landing Page",
+    "category": "Landing page",
+    "type": "landing",
+    "chars": 19431
+  },
+  {
+    "id": "creative-studio",
+    "title": "Creative Studio",
+    "category": "Agency",
+    "type": "hero",
+    "chars": 5481
+  },
+  {
+    "id": "creative-portfolio",
+    "title": "Creative Portfolio",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 5639
+  },
+  {
+    "id": "cozypaws",
+    "title": "CozyPaws",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6443
+  },
+  {
+    "id": "daisy-wild",
+    "title": "Daisy Wild",
+    "category": "Product",
+    "type": "features",
+    "chars": 10292
+  },
+  {
+    "id": "interactive-discovery",
+    "title": "Interactive Discovery",
+    "category": "Hero",
+    "type": "hero",
+    "chars": 6894
+  },
+  {
+    "id": "3d-jack-portfolio-hero",
+    "title": "3D Jack Portfolio",
+    "category": "Portfolio",
+    "type": "hero",
+    "chars": 13877
+  },
+  {
+    "id": "adhd-planner",
+    "title": "ADHD Planner",
+    "category": "App",
+    "type": "hero",
+    "chars": 8810
+  },
+  {
+    "id": "ai-trip-planner",
+    "title": "AI Trip Planner",
+    "category": "Travel",
+    "type": "hero",
+    "chars": 6398
+  },
+  {
+    "id": "personal-showcase",
+    "title": "Personal Showcase",
+    "category": "Portfolio",
+    "type": "hero",
+    "chars": 6948
+  },
+  {
+    "id": "trustflow",
+    "title": "TrustFlow",
+    "category": "Finance",
+    "type": "hero",
+    "chars": 6275
+  },
+  {
+    "id": "forecast-center",
+    "title": "Forecast Center",
+    "category": "Utility",
+    "type": "mobile",
+    "chars": 11253
+  },
+  {
+    "id": "neo-museum",
+    "title": "Neo Museum",
+    "category": "Website",
+    "type": "hero",
+    "chars": 15036
+  },
+  {
+    "id": "digital-director",
+    "title": "Digital Director",
+    "category": "Portfolio",
+    "type": "hero",
+    "chars": 8947
+  },
+  {
+    "id": "intelligent-operations",
+    "title": "Intelligent Operations",
+    "category": "Agency",
+    "type": "hero",
+    "chars": 10447
+  },
+  {
+    "id": "skybridge-404",
+    "title": "Skybridge 404",
+    "category": "404",
+    "type": "hero",
+    "chars": 7104
+  },
+  {
+    "id": "synth-mode",
+    "title": "Synth Mode",
+    "category": "Fashion",
+    "type": "hero",
+    "chars": 10533
+  },
+  {
+    "id": "agent-grove",
+    "title": "Agent Grove",
+    "category": "SaaS",
+    "type": "hero",
+    "chars": 7959
+  },
+  {
+    "id": "sparkform",
+    "title": "Sparkform",
+    "category": "Creative",
+    "type": "hero",
+    "chars": 6724
+  },
+  {
+    "id": "mostar-guide",
+    "title": "Mostar Guide",
+    "category": "Travel",
+    "type": "hero",
+    "chars": 27876
+  },
+  {
+    "id": "signal-id",
+    "title": "Signal ID",
+    "category": "Technology",
+    "type": "hero",
+    "chars": 11588
+  },
+  {
+    "id": "talent-collective",
+    "title": "Talent Collective",
+    "category": "Agency",
+    "type": "hero",
+    "chars": 9583
+  },
+  {
+    "id": "intelligence-layer",
+    "title": "Intelligence Layer",
+    "category": "Technology",
+    "type": "hero",
+    "chars": 11825
+  },
+  {
+    "id": "task-engine",
+    "title": "Task Engine",
+    "category": "SaaS",
+    "type": "features",
+    "chars": 14503
+  },
+  {
+    "id": "autonomous-ops",
+    "title": "Autonomous Ops",
+    "category": "SaaS",
+    "type": "features",
+    "chars": 18222
+  },
+  {
+    "id": "data-signal",
+    "title": "Data Signal",
+    "category": "Analytics",
+    "type": "hero",
+    "chars": 12007
+  },
+  {
+    "id": "cyber-layer",
+    "title": "Cyber Layer",
+    "category": "Cybersecurity",
+    "type": "hero",
+    "chars": 14235
+  },
+  {
+    "id": "ai-runtime",
+    "title": "AI Runtime",
+    "category": "AI",
+    "type": "hero",
+    "chars": 9593
+  },
+  {
+    "id": "deepthink",
+    "title": "DeepThink",
+    "category": "AI Assistant",
+    "type": "landing-page",
+    "chars": 13695
+  }
+]
